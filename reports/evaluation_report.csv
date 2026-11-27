@@ -1,0 +1,21 @@
+question,model_name,ai_answer,reference_answer,result
+What is the capital of India?,DemoModel,New Delhi,New Delhi,Correct
+What is 2 plus 2?,DemoModel,4,4,Correct
+What is the capital of France?,DemoModel,Berlin,Paris,Incorrect
+What is 5 times 3?,DemoModel,15,15,Correct
+Which planet is known as the Red Planet?,DemoModel,Earth,Mars,Incorrect
+What is the capital of Japan?,DemoModel,Tokyo,Tokyo,Correct
+What is 10 divided by 2?,DemoModel,5,5,Correct
+Who wrote Hamlet?,DemoModel,William Shakespeare,William Shakespeare,Correct
+What is the largest planet in our solar system?,DemoModel,Jupiter,Jupiter,Correct
+How many days are there in a week?,DemoModel,7,7,Correct
+What is the chemical symbol of water?,DemoModel,CO2,H2O,Incorrect
+What is 12 multiplied by 3?,DemoModel,36,36,Correct
+Which gas do plants absorb?,DemoModel,Oxygen,Carbon Dioxide,Incorrect
+What is the capital of Germany?,DemoModel,Berlin,Berlin,Correct
+How many sides does a triangle have?,DemoModel,3,3,Correct
+What is the square root of 81?,DemoModel,9,9,Correct
+Who developed Python?,DemoModel,Guido van Rossum,Guido van Rossum,Correct
+What is the boiling point of water in Celsius?,DemoModel,100,100,Correct
+Which is the nearest star to Earth?,DemoModel,Sun,Sun,Correct
+What is 15 plus 25?,DemoModel,40,40,Correct
